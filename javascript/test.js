@@ -15,3 +15,12 @@ let age = 18;
 
 console.log(typeof undefined);
 console.log(typeof null);
+
+//let valueNumber = Number(score);
+//console.log(typeof valueNumber);
+let value = "anshika";
+console.log(value);
+console.log(typeof value);
+let num = Number(value);
+console.log(num);
+console.log(typeof num);
