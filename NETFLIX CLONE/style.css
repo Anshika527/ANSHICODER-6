@@ -1,25 +1,41 @@
+/* =========================
+   1. GLOBAL RESET
+========================= */
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
+/* =========================
+   2. HERO SECTION
+========================= */
+
 .herosec {
-  height: 700px;
+  min-height: 700px;
+  height: auto;
   width: 100%;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
     url("background_image.jpeg");
   background-color: black;
   background-size: cover;
+  background-position: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
 }
+
+/* =========================
+   3. NAVBAR
+========================= */
+
 .navbar {
   height: 80px;
-  width: 80%;
-
+  width: 100%;
+  padding: 0 10%;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -32,11 +48,13 @@
   font-size: 36px;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+
 .login {
   display: flex;
   gap: 12px;
   align-items: center;
 }
+
 .language {
   position: relative;
   display: flex;
@@ -66,15 +84,22 @@
   color: black;
   background-color: white;
 }
+
 .signin {
   border: none;
   border-radius: 4px;
-  background-color: rgb(220 13 13);
+  background-color: rgb(220, 13, 13);
   color: white;
+  white-space: nowrap;
   font-weight: 700;
   height: 32px;
   padding: 9px 16px;
 }
+
+/* =========================
+   4. HERO CONTENT
+========================= */
+
 .content {
   color: white;
   margin-top: 140px;
@@ -84,7 +109,9 @@
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   font-size: 48px;
   font-weight: 700;
+  line-height: 1.2;
 }
+
 .cont2 {
   width: 500px;
   max-width: 90%;
@@ -94,7 +121,9 @@
   font-size: 16px;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   font-weight: bold;
+  line-height: 1.5;
 }
+
 .cont3 {
   width: 90%;
   max-width: 600px;
@@ -105,7 +134,13 @@
   font-size: 16px;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   word-spacing: -2px;
+  line-height: 1.5;
 }
+
+/* =========================
+   5. EMAIL FORM
+========================= */
+
 .starting {
   color: white;
   display: flex;
@@ -117,6 +152,7 @@
   gap: 10px;
   margin-top: 10px;
 }
+
 .email {
   width: 400px;
   height: 60px;
@@ -125,10 +161,12 @@
   padding: 24px 16px 8px;
   font-size: 16px;
 }
+
 .email input::placeholder {
   font-size: 16px;
   color: rgba(255, 255, 255, 0.338);
 }
+
 .email input {
   border: none;
   outline: none;
@@ -136,6 +174,7 @@
   color: white;
   width: 100%;
 }
+
 .start {
   color: white;
   font-size: 20px;
@@ -148,6 +187,11 @@
   border: none;
   flex-shrink: 0;
 }
+
+/* =========================
+   6. FOOTER
+========================= */
+
 .footer {
   height: auto;
   width: 100%;
@@ -157,99 +201,7 @@
   align-items: center;
   flex-direction: column;
 }
-.cont4 {
-  color: white;
-  font-size: 16px;
-  font-family: Arial, Helvetica, sans-serif;
-  margin-top: 40px;
-  font-weight: 400;
-  margin-bottom: 10px;
-}
-.footer .account .starting {
-  width: 100%;
-  max-width: none;
-}
 
-.footer .account .email {
-  width: 600px;
-}
-
-.helpline {
-  height: auto;
-  width: 80%;
-  font-size: 16px;
-  font-family: Arial, Helvetica, sans-serif;
-  color: rgba(255, 255, 255, 0.741);
-  margin-top: 60px;
-  margin-bottom: 5px;
-}
-.help-center {
-  margin-top: 60px;
-  width: 80%;
-}
-.help-center ul {
-  width: 100%;
-  list-style: none;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-}
-
-.help-center a {
-  color: rgba(255, 255, 255, 0.741);
-  font-size: 14px;
-  font-family: Arial, Helvetica, sans-serif;
-}
-.foot-lang {
-  width: 80%;
-  height: auto;
-  margin-top: 60px;
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-}
-.query {
-  height: auto;
-  width: 80%;
-  display: flex;
-  align-items: center;
-}
-.statement {
-  color: white;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 20px;
-  font-weight: bolder;
-  margin-top: 15px;
-}
-.boxes {
-  height: auto;
-  width: 90%;
-  margin-top: 30px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  flex-direction: row;
-  gap: 15px;
-}
-.box {
-  height: 250px;
-  width: 300px;
-  background: linear-gradient(135deg, #192247, #210e17);
-  border-radius: 8px;
-}
-.box h2 {
-  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-  margin: 10px 10px 10px 10px;
-  color: white;
-}
-
-.box p {
-  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-  font-size: 18px;
-  margin: 20px 10px 10px 10px;
-  color: rgba(245, 245, 245, 0.675);
-}
 .movies {
   height: auto;
   width: 80%;
@@ -261,10 +213,202 @@
   font-family: Arial, Helvetica, sans-serif;
   font-size: 24px;
 }
+
+.query {
+  height: auto;
+  width: 80%;
+  display: flex;
+  align-items: center;
+}
+
+.statement {
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  font-weight: bolder;
+  margin-top: 15px;
+}
+
+/* =========================
+   7. FEATURE CARDS
+========================= */
+
+.boxes {
+  width: 90%;
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 15px;
+}
+
+.box {
+  width: 100%;
+  min-width: 0;
+  min-height: 250px;
+  height: auto;
+  background: linear-gradient(135deg, #192247, #210e17);
+  border-radius: 8px;
+}
+
+.box h2 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin: 10px;
+  color: white;
+}
+
+.box p {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 18px;
+  margin: 20px 10px 10px;
+  color: rgba(245, 245, 245, 0.675);
+}
+
+/* =========================
+   8. FOOTER ACCOUNT FORM
+========================= */
+
+.cont4 {
+  color: white;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 40px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.footer .account {
+  width: 100%;
+}
+
+.footer .account .starting {
+  width: 100%;
+  max-width: none;
+}
+
+.footer .account .email {
+  width: 600px;
+}
+
+/* =========================
+   9. HELP CENTER
+========================= */
+
+.helpline {
+  height: auto;
+  width: 80%;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgba(255, 255, 255, 0.741);
+  margin-top: 60px;
+  margin-bottom: 5px;
+}
+
+.help-center {
+  margin-top: 60px;
+  width: 80%;
+}
+
+.help-center ul {
+  width: 100%;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.help-center li {
+  min-width: 0;
+}
+
+.help-center a {
+  color: rgba(255, 255, 255, 0.741);
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.foot-lang {
+  width: 80%;
+  height: auto;
+  margin-top: 60px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* =========================
+   10. TABLET AND MOBILE
+========================= */
+
 @media (max-width: 600px) {
-  .herosec .starting {
-    flex-direction: column;
+  /* Navbar */
+
+  .navbar {
+    padding: 0 4%;
+    gap: 8px;
   }
+
+  .netflix {
+    width: auto;
+    font-size: clamp(18px, 6vw, 24px);
+    flex-shrink: 0;
+  }
+
+  .login {
+    gap: 4px;
+  }
+
+  .lang {
+    font-size: 12px;
+    padding: 4px 5px 4px 25px;
+  }
+
+  .language i {
+    left: 8px;
+    font-size: 15px;
+  }
+
+  .signin {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+
+  /* Hero */
+
+  .herosec {
+    min-height: 700px;
+    height: auto;
+    padding-bottom: 40px;
+  }
+
+  .content {
+    width: 90%;
+    margin-top: clamp(90px, 18vh, 140px);
+    font-size: clamp(28px, 7vw, 36px);
+    line-height: 1.2;
+  }
+
+  .cont2 {
+    width: 90%;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .cont3 {
+    width: 90%;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Hero email form */
+
+  .herosec .starting {
+    width: 90%;
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
   .herosec .email {
     width: 100%;
   }
@@ -274,16 +418,92 @@
     max-width: 300px;
   }
 
-  .navbar {
+  /* Footer account form */
+
+  .account {
     width: 90%;
   }
+
+  .footer .account .starting {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer .account .email {
+    width: 100%;
+  }
+
+  .footer .account .start {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* Footer links */
+
+  .help-center {
+    width: 85%;
+  }
+
+  .help-center ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 20px;
+  }
+
+  .helpline {
+    width: 85%;
+    font-size: 14px;
+  }
+
+  .foot-lang {
+    width: 85%;
+  }
+
+  /* Other sections */
+
+  .movies {
+    width: 90%;
+  }
+
+  .statement {
+    font-size: 18px;
+  }
+}
+
+/* =========================
+   11. VERY SMALL SCREENS
+========================= */
+
+@media (max-width: 380px) {
+  .navbar {
+    padding: 0 3%;
+  }
+
   .netflix {
-    font-size: 28px;
+    font-size: 18px;
   }
+
   .login {
-    gap: 6px;
+    gap: 3px;
   }
+
+  .lang {
+    font-size: 11px;
+    padding: 4px 4px 4px 22px;
+  }
+
+  .language i {
+    left: 6px;
+    font-size: 14px;
+  }
+
+  .signin {
+    font-size: 11px;
+    padding: 5px 6px;
+  }
+
   .content {
-    font-size: 32px;
+    font-size: clamp(25px, 8vw, 30px);
   }
 }
