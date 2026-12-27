@@ -44,10 +44,30 @@ const users = [
   },
 ];
 //console.log(users[0].email);
-console.log(tinderUser);
+//console.log(tinderUser);
 
 //console.log(Object.keys(tinderUser));
 //console.log(Object.values(tinderUser));
 //console.log(Object.entries(tinderUser));
 
-console.log(tinderUser.hasOwnProperty("isLogged"));
+// console.log(tinderUser.hasOwnProperty("isLogged"));
+
+const course = {
+  courseName: "js in hindi",
+  price: 999,
+  courseTeacher: "hitesh",
+};
+
+// course.courseTeacher
+
+const { courseTeacher: teacher } = course;
+
+console.log(teacher);
+
+/*{
+  "name":"anshika",
+  "course":"btech",
+  "price":"8 lakh"
+}*/
+
+[{}, {}, {}];
